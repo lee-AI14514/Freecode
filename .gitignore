@@ -1,0 +1,17 @@
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+.venv/
+venv/
+
+.ruff_cache/       # Ruff
+.mypy_cache/       # Mypy
+.pytest_cache/     # Pytest
+
+.env
+
+**/node_modules/
+workspace-*
+.uv/

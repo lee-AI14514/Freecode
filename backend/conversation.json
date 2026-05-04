@@ -1,0 +1,15 @@
+{
+    "example": {
+        "agent": "main(use agent's name)",
+        "chat": [
+            {
+                "role": "user",
+                "content": "hello"
+            },
+            {
+                "role":"assistant",
+                "content":"Hello! I'm FreeCode AI agnet,what can I do for you?"
+            }
+        ]
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "deepseek(model-name)": {
+        "base_url": "https://api.deepseek.com/v1",
+        "chat_model": "deepseek-chat",
+        "api_key": "sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    }
+}

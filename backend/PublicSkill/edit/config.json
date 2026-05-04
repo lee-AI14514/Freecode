@@ -1,0 +1,27 @@
+{
+  "edit_tool": {
+    "name": "edit-file-tool",
+    "version": "1.0.0",
+    "description": "文件编辑工具",
+    "author": "PublicSkill",
+    "license": "MIT"
+  },
+  "default_settings": {
+    "encoding": "utf-8",
+    "backup_enabled": false,
+    "replace_all": false
+  },
+  "supported_operations": [
+    "replace_text",
+    "insert_line",
+    "delete_line",
+    "delete_line_by_text"
+  ],
+  "examples": {
+    "replace": "python edit/scripts/edit.py file.txt 'old' 'new'",
+    "replace_all": "python edit/scripts/edit.py file.txt 'old' 'new' -a",
+    "insert": "python edit/scripts/edit.py file.txt -i '5:new content'",
+    "delete": "python edit/scripts/edit.py file.txt -d 10",
+    "remove": "python edit/scripts/edit.py file.txt -r 'text to remove'"
+  }
+}
