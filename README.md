@@ -121,6 +121,17 @@ FreeCode/
 └── README.md
 ```
 
+## Adding an Agent
+
+Use `backend/src/helpers.py` to create a new agent with workspace, `AGENTS.md`, `MEMORY.md`, and `agents.json` entry:
+
+```bash
+cd backend
+uv run src/helpers.py
+# Enter your agent's name: my-agent
+# Enter your agent use model: default
+```
+
 ## Available Scripts
 
 ### Frontend
